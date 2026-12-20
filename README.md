@@ -57,22 +57,6 @@
 
 Building an **end-to-end MLOps pipeline** using OpenAQ sensor data to classify air quality into categories (Good, Moderate, Poor), including ingestion, preprocessing, model training, experiment tracking, and deployment.
 
----
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:001F54,100:00509D&height=55&section=header&text=✅%20Featured%20Project&fontColor=ffffff&fontSize=26"/>
-
-### Cloud Cover Estimation using Multiple Linear Regression
-
-- Data Cleaning
-- Feature Engineering
-- Multiple Linear Regression
-- Model Evaluation
-- Documentation
-
-🔗 Repository:
-https://github.com/venkateshakash46/Cloud-Cover-Estimation-Using-Multiple-Linear-Regression
-
----
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:001F54,100:00509D&height=55&section=header&text=🔒%20Research&fontColor=ffffff&fontSize=26"/>
 
