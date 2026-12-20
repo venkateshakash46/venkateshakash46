@@ -65,18 +65,7 @@
   <img src="https://img.shields.io/badge/LLM-Large%20Language%20Models-412991?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
 </p>
----
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:001F54,100:00509D&height=55&section=header&text=🔥%20Current%20Focus&fontColor=ffffff&fontSize=26"/>
-
-Building an **end-to-end MLOps pipeline** using OpenAQ sensor data to classify air quality into categories (Good, Moderate, Poor), including ingestion, preprocessing, model training, experiment tracking, and deployment.
-
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:001F54,100:00509D&height=55&section=header&text=🔒%20Research&fontColor=ffffff&fontSize=26"/>
-
-Currently working on an independent research project proposing a novel Decision Tree splitting criterion. Repository remains private while preparing the manuscript.
-
----
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:001F54,100:00509D&height=55&section=header&text=📊%20GitHub%20Statistics&fontColor=ffffff&fontSize=26"/>
 
