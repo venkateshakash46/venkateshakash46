@@ -46,11 +46,25 @@
 <img src="https://skillicons.dev/icons?i=python,mysql"/>
 </p>
 
-### Tools
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,git,github,idea"/>
+### Tools & Platforms
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,pycharm,git,github,idea,fastapi,postman,googlecolab"/>
 </p>
 
+### Data Visualization & MLOps
+<p align="left">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Evidently-7B61FF?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/>
+</p>
+
+### AI & LLM
+<p align="left">
+  <img src="https://img.shields.io/badge/LLM-Large%20Language%20Models-412991?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
+</p>
 ---
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:001F54,100:00509D&height=55&section=header&text=🔥%20Current%20Focus&fontColor=ffffff&fontSize=26"/>
